@@ -1,0 +1,26 @@
+body{
+    background-color: azure;
+}
+p{
+color: blueviolet;
+text-align: justify;
+width: 300px;
+background-color: blue;
+height: 400px;
+max-width: 500px;
+min-width: 400px;
+max-height: 700px;
+min-height: 300px;
+border: solid 5px brown;
+font-size: medium;
+border-radius: 7px;
+border-top: solid 10px yellow;
+padding: 10px 10px 15px 15px;
+padding: 10px 10px 20px;
+padding: 10px 15px;
+margin-top: 70px;
+margin-bottom: 50px;
+margin-left: 50px;
+margin-right: 60px;
+margin: auto;
+}

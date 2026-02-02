@@ -1,0 +1,17 @@
+body{
+
+    background-color: blanchedalmond;
+    text-align: center;
+    background-image: url("./images\ \(1\).jfif");
+    background-repeat: repeat-x;
+    background-position: top;
+    background-attachment: fixed;
+}
+h1{
+    color: rgb(55, 75, 200);
+}
+p{
+    color: blueviolet;
+    font-size: 20px;
+}
+/*css comment*/
